@@ -1,0 +1,46 @@
+# ============================================================
+# .gitignore — Credit Card Fraud Detection Project
+# ============================================================
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# --- Virtual Environment ---
+venv/
+env/
+.venv/
+.env/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Data (large files) ---
+data/*.csv
+data/**/*.csv
+
+# --- Models ---
+models/*.joblib
+models/*.pkl
+models/*.pickle
+
+# --- IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Misc ---
+*.log
+*.tmp
