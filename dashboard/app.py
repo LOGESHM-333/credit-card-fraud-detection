@@ -133,8 +133,9 @@ def load_data():
     """Load the raw dataset."""
     path = PROJECT_ROOT / "data" / "raw" / "creditcard.csv"
     if not path.exists():
-        st.error(f"Dataset not found at {path}. Run `python scripts/generate_synthetic_data.py` first.")
-        st.stop()
+        st.warning("Dataset not found locally. Generating synthetic data in memory for cloud deployment (this takes ~5 seconds)...")
+        from scripts.generate_synthetic_data import generate_synthetic_creditcard_data
+        return generate_synthetic_creditcard_data()
     return pd.read_csv(path)
 
 
